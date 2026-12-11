@@ -15,7 +15,7 @@ public class HelloController {
     @GetMapping
     public ResponseEntity<?> greetings() {
 
-        return new ResponseEntity<Object>("<h1 style='color:green;'>Congratulations, your app v1 has been deployed!<h1>", HttpStatus.OK);
+        return new ResponseEntity<Object>("<h1 style='color:green;'>Congratulations, your app v2 has been deployed!<h1>", HttpStatus.OK);
     }
 
 }
